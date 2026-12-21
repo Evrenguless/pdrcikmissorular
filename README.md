@@ -46,17 +46,13 @@ Derleme veya sunucu tarafı kod gerekmez.
 2014 yılı 49. sorunun cevabı, resmi ÖSYM cevap anahtarına göre `D` olarak kullanılmıştır.
 
 
-## Arama motorları için içerik sayfaları
+## İçerik sayfaları
 
 - `yillar/`: 13 yıl rehberi ve yıl arşivi.
 - `konular/`: 9 konu rehberi ve konu arşivi.
 - `analiz/`: Gerçek arşiv sayılarına göre yıl/konu dağılımı.
-- `sitemap.xml`: Ana sayfa dahil 26 canonical adres.
 - `scripts/build-seo.py`: JSON verilerinden statik sayfaları yeniden üretir. Veri değiştiğinde `python3 scripts/build-seo.py` çalıştırın.
 
 Uygulama girişleri: `?year=2025`, `?topic=0` (tüm yıllar), `?year=2025&topic=0` (seçili yıl), `?topics=all`.
 
-Google Search Console’da doğrulanmış mülk için site haritası adresi:
-`https://evrenguless.github.io/pdrcikmissorular/sitemap.xml`
-
-Site GitHub Pages üzerinde `https://evrenguless.github.io/pdrcikmissorular/` adresinde yayınlanır; özel alan adı (`CNAME`) kullanılmaz. `robots.txt` site haritasını belirtir. Search Console doğrulaması ve sitemap gönderimi hesap erişimi gerektirir; yayınlanması Google dizinine alınmayı veya belirli bir sıralamayı garanti etmez.
+Site GitHub Pages üzerinde `https://evrenguless.github.io/pdrcikmissorular/` adresinde yayınlanır; özel alan adı (`CNAME`) kullanılmaz. Site arama motorlarında görünmemesi için kapalıdır: her sayfada `noindex,nofollow,noarchive,noimageindex` etiketi vardır, site haritası ve `robots.txt` yoktur (`robots.txt` engeli Google'ın `noindex` etiketini görmesini önleyeceği için bilerek kullanılmaz).

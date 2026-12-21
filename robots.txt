@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://evrenguless.github.io/pdrcikmissorular/sitemap.xml
