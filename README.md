@@ -57,6 +57,6 @@ Derleme veya sunucu tarafı kod gerekmez.
 Uygulama girişleri: `?year=2025`, `?topic=0` (tüm yıllar), `?year=2025&topic=0` (seçili yıl), `?topics=all`.
 
 Google Search Console’da doğrulanmış mülk için site haritası adresi:
-`https://cikmissorular.pdrkampus.com/sitemap.xml`
+`https://evrenguless.github.io/pdrcikmissorular/sitemap.xml`
 
-Site GitHub Pages üzerinde `cikmissorular.pdrkampus.com` özel alan adıyla yayınlanır. `CNAME` dosyası bu alan adını tanımlar. Squarespace DNS kaydı: `cikmissorular` / `CNAME` / `evrenguless.github.io`. `robots.txt` site haritasını belirtir. Search Console doğrulaması ve sitemap gönderimi hesap erişimi gerektirir; yayınlanması Google dizinine alınmayı veya belirli bir sıralamayı garanti etmez.
+Site GitHub Pages üzerinde `https://evrenguless.github.io/pdrcikmissorular/` adresinde yayınlanır; özel alan adı (`CNAME`) kullanılmaz. `robots.txt` site haritasını belirtir. Search Console doğrulaması ve sitemap gönderimi hesap erişimi gerektirir; yayınlanması Google dizinine alınmayı veya belirli bir sıralamayı garanti etmez.
